@@ -17,3 +17,35 @@ Registry benchmark IDEA-B2: Mission 6 produces useful owner-scoped related, dupl
 
 ## Registry link
 Mission Control registry entry `ideabin` in [control/PROJECTS.yaml](https://github.com/TheRealSynth/agent-mission-control/blob/main/control/PROJECTS.yaml) (TheRealSynth/agent-mission-control). Status: PAUSED by owner 2026-09-29; no dispatch until the owner explicitly resumes.
+
+## Who it is for
+
+People organizing and comparing their own ideas.
+
+## Status now
+
+**Paused · December 28, 2026.** The existing pause remains in force. These criteria apply only if work resumes.
+
+## Done means
+
+- [ ] At least 100 authorized ideas retain original text and traceable structured records.
+- [ ] Related, duplicate, merge and shared-capability suggestions have an explanation and stay within one account.
+- [ ] A chosen idea becomes a plan with a preserved prediction and an outcome comparison.
+
+## Steps left, in order
+
+1. Wait for the owner’s scope decision.
+2. If resumed, verify provenance and isolation on a controlled sample.
+3. Compare ranking with the existing notes workflow and inspect the selected plan against its outcome.
+
+## Blockers and what only the owner can do
+
+Only the owner can resume work after assessing product overlap.
+
+## Hard limits
+
+Do not overwrite original ideas or historical predictions. Keep private examples and credentials out of source.
+
+## Sources used
+
+README.md, AGENTS.md, docs/ROADMAP.md, apps/web/app/ideas/page.tsx and the prior goal.
